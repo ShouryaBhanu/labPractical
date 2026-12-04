@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 The program is written by programmer B
+=======
+changes are done by programmer A
+>>>>>>> conflict-a
