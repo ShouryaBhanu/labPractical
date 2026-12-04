@@ -1,1 +1,1 @@
-this is the orignalfile
+the conflict with main branch is resolved
