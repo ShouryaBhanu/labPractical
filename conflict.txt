@@ -1,5 +1,1 @@
-<<<<<<< HEAD
-The program is written by programmer B
-=======
-changes are done by programmer A
->>>>>>> conflict-a
+conflit is resolved and this is the merged file of a and b
